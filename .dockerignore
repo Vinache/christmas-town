@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+data
+*.zip
+*.log
+圣诞小镇计划书.md
+DEPLOY_CN.md
+scripts
